@@ -1,0 +1,9 @@
+STATUS: PENDING RUNTIME VERIFICATION
+
+Runtime execution of `ffmpeg.exe -version` and `ffmpeg.exe -buildconf` has NOT yet been performed on a Windows x64 host.
+
+Expected pinned upstream archive:
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-15-12-47/ffmpeg-n9.1-36-g6a99270c64-win64-gpl-9.1.zip
+
+Expected SHA-256 (raw binary):
+741ede58310730b323a5daecf4b07a729b02531e56297eb2128862d950bee6be
