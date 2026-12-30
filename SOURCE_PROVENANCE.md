@@ -6,6 +6,11 @@ ClipSplit distributes prebuilt **FFmpeg 9.1** executables as separate external s
 
 - **Project:** FFmpeg (`https://ffmpeg.org/`)
 - **Release Series:** `9.1`
+- **Official Source Archive:** `https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz`
+- **Mirrored Release Asset:** `https://github.com/rampeled1/clipsplit-ffmpeg-source/releases/download/ffmpeg-9.1-source/ffmpeg-9.1-corresponding-source.tar.xz`
+- **Archive Filename:** `ffmpeg-9.1-corresponding-source.tar.xz`
+- **Archive Size:** `12,557,532` bytes
+- **Archive SHA-256:** `1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433`
 - **Official Source Downloads:** `https://ffmpeg.org/download.html`
 - **Official Git Repository:** `https://git.ffmpeg.org/ffmpeg.git`
 - **Modifications by ClipSplit:** None (unmodified upstream builds from the providers listed below).
