@@ -1,0 +1,20 @@
+ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers
+built with Apple clang version 21.0.0 (clang-2100.5.3.3)
+configuration: --prefix=/tmp/ffmpeg-build/out --arch=arm64 --target-os=darwin --cc=clang --disable-gpl --disable-version3 --disable-nonfree --disable-doc --disable-ffplay --disable-ffprobe --disable-network --disable-encoders --disable-decoders --disable-hwaccels --disable-filters --disable-devices --disable-bsfs --enable-bsf='h264_mp4toannexb,hevc_mp4toannexb,aac_adtstoasc' --enable-protocol='file,pipe' --enable-demuxer='mov,matroska,avi,mpegts,flv,mp3,wav,flac,ogg' --enable-muxer='mp4,mov,matroska,avi,mpegts,mp3,wav,flac,ogg' --enable-parser='h264,hevc,vp8,vp9,av1,aac,mp3,opus,vorbis,flac,ac3'
+libavutil      61. 19.100 / 61. 19.100
+libavcodec     63. 24.100 / 63. 24.100
+
+Dynamic dependencies (otool -L — Apple system frameworks/libs only):
+- /usr/lib/libSystem.B.dylib
+- /usr/lib/libz.1.dylib
+- /usr/lib/libbz2.1.0.dylib
+- /usr/lib/libiconv.2.dylib
+- /System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox
+- /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+- /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia
+- /System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo
+- /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+
+External third-party dependencies: NONE (0)
+License: LGPLv2.1+
+Binary SHA-256: 57a61abb575819f8f6db33acf6a8479bc7a37a1a6aafbe4fbbf44e097ec699cc
